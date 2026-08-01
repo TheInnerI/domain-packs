@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+dist/
+target/
+*.db
+*.db-shm
+*.db-wal
+.DS_Store
+node_modules/
